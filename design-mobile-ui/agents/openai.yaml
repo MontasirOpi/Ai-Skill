@@ -1,0 +1,14 @@
+interface:
+  display_name: Design Mobile UI
+  short_description: Audit screenshots and design original mobile UI
+  default_prompt: Use $design-mobile-ui to analyze these reference screens and design
+    an original mobile flow for my app.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
